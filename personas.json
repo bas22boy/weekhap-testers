@@ -485,5 +485,263 @@
       "theme": "light",
       "reduce_motion": true
     }
+  },
+  {
+    "id": "ruud",
+    "platform": "web",
+    "profile": "Vrachtwagenchauffeur, 55, kookt in het weekend voor het hele gezin van 6, telefoon met grote tekst.",
+    "goal": "Een weekmenu voor 6 personen maken en zien wat het kost.",
+    "locale": "nl-NL",
+    "geo": [
+      51.9244,
+      4.4777
+    ],
+    "device": {
+      "name": "iPhone 13 mini, Safari (WebKit)",
+      "emulate": "iPhone 13 Mini",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "noor",
+    "platform": "web",
+    "profile": "Verpleegkundige, 29, werkt in ploegen, kookt maar 3 avonden per week, donkere modus.",
+    "goal": "Een menu voor alleen maandag, woensdag en vrijdag maken.",
+    "locale": "nl-NL",
+    "geo": [
+      52.1601,
+      4.497
+    ],
+    "device": {
+      "name": "iPhone 14, Safari (WebKit)",
+      "emulate": "iPhone 14",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "kees",
+    "platform": "web",
+    "profile": "Vader, 44, kleurenblind (rood-groen), let op aanbiedingen bij AH.",
+    "goal": "Zien welke maaltijden deze week in de bonus zijn en of het verschil met normaal klopt.",
+    "locale": "nl-NL",
+    "geo": [
+      52.0116,
+      4.3571
+    ],
+    "device": {
+      "name": "Pixel 5, Chrome (Chromium)",
+      "emulate": "Pixel 5",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "lotte",
+    "platform": "web",
+    "profile": "Studente, 19, nooit eerder zelf gekookt, snapt kooktermen niet.",
+    "goal": "Een makkelijk recept vinden en begrijpen wat ze moet kopen.",
+    "locale": "nl-NL",
+    "geo": [
+      51.5555,
+      5.0913
+    ],
+    "device": {
+      "name": "iPhone 12, Safari (WebKit)",
+      "emulate": "iPhone 12",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "ahmed",
+    "platform": "web",
+    "profile": "Taxichauffeur, 48, eet halal, kookt voor vrouw en drie kinderen, doet boodschappen bij Dirk.",
+    "goal": "Dirk kiezen en een week met alleen kip, rund en vis plannen.",
+    "locale": "nl-NL",
+    "geo": [
+      52.3676,
+      4.9041
+    ],
+    "device": {
+      "name": "Galaxy S9+, Chrome (Chromium)",
+      "emulate": "Galaxy S9+",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "ingrid",
+    "platform": "web",
+    "profile": "Weduwe, 78, kookt voor 1, gebruikt de tablet van haar dochter, alles groot.",
+    "goal": "Een menu voor 1 persoon maken en de lijst doorlopen.",
+    "locale": "nl-NL",
+    "geo": [
+      52.5168,
+      6.083
+    ],
+    "device": {
+      "name": "iPad Mini, Safari (WebKit)",
+      "emulate": "iPad Mini",
+      "theme": "light",
+      "reduce_motion": true
+    }
+  },
+  {
+    "id": "bram",
+    "platform": "web",
+    "profile": "Sportschoolfanaat, 27, wil eiwitrijk eten en precies weten wat hij binnenkrijgt.",
+    "goal": "Eiwitrijke recepten vinden en een week vullen.",
+    "locale": "nl-NL",
+    "geo": [
+      51.8126,
+      5.8372
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "eva",
+    "platform": "web",
+    "profile": "Moeder van een kind met een notenallergie, 36, heel voorzichtig.",
+    "goal": "Een allergie voor noten instellen en controleren dat geen recept noten bevat.",
+    "locale": "nl-NL",
+    "geo": [
+      51.6978,
+      5.3037
+    ],
+    "device": {
+      "name": "iPhone 15, Safari (WebKit)",
+      "emulate": "iPhone 15",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "joost",
+    "platform": "web",
+    "profile": "Thuiswerker, 41, wil alleen de lijst naar zijn winkel (PLUS) sturen en zo min mogelijk tikken.",
+    "goal": "PLUS kiezen, een weekmenu maken en de lijst naar de winkel sturen.",
+    "locale": "nl-NL",
+    "geo": [
+      52.2215,
+      6.8937
+    ],
+    "device": {
+      "name": "Galaxy S24, Chrome (Chromium)",
+      "emulate": "Galaxy S24",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "mila",
+    "platform": "web",
+    "profile": "Ontwerper, 31, kritisch op vormgeving, iPad liggend.",
+    "goal": "Kijken of alles netjes uitgelijnd en consistent is op elk scherm.",
+    "locale": "nl-NL",
+    "geo": [
+      52.3874,
+      4.6462
+    ],
+    "device": {
+      "name": "iPad Pro 11, Safari (WebKit)",
+      "emulate": "iPad Pro 11",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "gerrit",
+    "platform": "web",
+    "profile": "Boer, 63, slecht internet, ongeduldig, tikt twee keer als iets niet meteen reageert.",
+    "goal": "Een recept aan het weekmenu toevoegen en terugkijken wat erin staat.",
+    "locale": "nl-NL",
+    "geo": [
+      53.0,
+      6.55
+    ],
+    "device": {
+      "name": "Galaxy S8, Chrome (Chromium)",
+      "emulate": "Galaxy S8",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "yara",
+    "platform": "web",
+    "profile": "Studente, 24, deelt een huis met 4 anderen, wil samen plannen.",
+    "goal": "Huisgenoten uitnodigen of het menu delen en kijken wat er dan gebeurt.",
+    "locale": "nl-NL",
+    "geo": [
+      52.0907,
+      5.1214
+    ],
+    "device": {
+      "name": "iPhone SE, Safari (WebKit)",
+      "emulate": "iPhone SE",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "tim",
+    "platform": "web",
+    "profile": "Programmeur, 33, test graag randgevallen: lege velden, rare tekens, heel lange namen.",
+    "goal": "Een eigen recept met vreemde invoer toevoegen en kijken wat de app ermee doet.",
+    "locale": "nl-NL",
+    "geo": [
+      52.0705,
+      4.3007
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "anouk",
+    "platform": "web",
+    "profile": "Diëtist, 39, let op porties en hoeveelheden.",
+    "goal": "Het aantal personen aanpassen en controleren of de hoeveelheden meeschalen.",
+    "locale": "nl-NL",
+    "geo": [
+      51.4416,
+      5.4697
+    ],
+    "device": {
+      "name": "iPhone 14 Pro Max, Safari (WebKit)",
+      "emulate": "iPhone 14 Pro Max",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "wim",
+    "platform": "web",
+    "profile": "Gepensioneerd, 69, gebruikt een schermlezer-achtige werkwijze: leest alles, tikt pas als hij het snapt.",
+    "goal": "Alle instellingen doorlopen en uitleggen wat elke instelling doet.",
+    "locale": "nl-NL",
+    "geo": [
+      52.6324,
+      4.7534
+    ],
+    "device": {
+      "name": "Galaxy S24, Chrome (Chromium)",
+      "emulate": "Galaxy S24",
+      "theme": "light",
+      "increase_contrast": true
+    }
+  },
+  {
+    "id": "sophie",
+    "platform": "web",
+    "profile": "Drukke manager, 37, wil in 1 minuut klaar zijn: kiezen, lijst, klaar.",
+    "goal": "Zo snel mogelijk een hele week plannen met de minste tikken.",
+    "locale": "nl-NL",
+    "geo": [
+      52.3702,
+      4.8952
+    ],
+    "device": {
+      "name": "iPhone 15 Pro, Safari (WebKit)",
+      "emulate": "iPhone 15 Pro",
+      "theme": "light"
+    }
   }
 ]
