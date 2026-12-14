@@ -1,0 +1,24 @@
+# Weekhap: test de echte app als een nieuwe gebruiker
+
+Lees eerst AGENT_BRIEF.md: de regels en het rapport gelden hier ook. Dit voegt eraan toe:
+
+- **De app:** Weekhap op https://homemeal.io (Nederlands; heet in de app "Homemeal"). Recepten kiezen,
+  een weekmenu maken, een boodschappenlijst met echte producten, prijzen en aanbiedingen van je
+  eigen supermarkt, en door naar de winkel.
+- **Dit is de echte app met echte data.** Prijzen en aanbiedingen zijn van deze week.
+- **Inloggen:** met de gebruikersnaam en het wachtwoord onderaan deze opdracht. Maak geen nieuw
+  account, gebruik "Nieuw hier?" en "Log in met Google" niet, en verander het wachtwoord niet.
+  Zet de gebruikersnaam en het wachtwoord nergens in je rapport.
+- **Je deelt dit account met andere testers die tegelijk testen.** Staat er al iets in het weekmenu
+  of de lijst dat jij er niet in zette, of verandert de gekozen winkel, dan is dat een andere tester,
+  geen fout. Kies aan het begin de winkel uit je doel (staat er geen in, laat hem dan staan).
+- **Niet doen:** een echt mandje bij een winkel vullen of iets bestellen, een winkelaccount koppelen,
+  het account of gegevens verwijderen, uitnodigingen of mails naar echte adressen sturen.
+- **Je doel** staat bij je persona. Speel het eerlijk; lukt iets niet, dan is dat een bevinding.
+- **Let vooral op:**
+  - kloppen prijzen, aanbiedingen en kortingspercentages met de gekozen winkel (een korting die
+    niets bespaart, een totaal dat niet optelt, aanbiedingen van een andere winkel)?
+  - producten op de lijst die niet passen bij het ingrediënt (verkeerd product gekoppeld);
+  - teksten in het Engels, afgekapte of overlappende tekst, knoppen onder de rand of het toetsenbord;
+  - na een herlaadactie (`reload`): is je weekmenu en lijst er nog?
+- **Rapport in het Nederlands.**

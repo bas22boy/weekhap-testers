@@ -524,6 +524,18 @@ jobs:
           GH_TOKEN: ${{ secrets.SOURCE_REPO_TOKEN || github.token }}
         run: bash scripts/bug_report.sh
 
+      # Weekhap: the login of the test account, from secrets (masked in the log; the agent's
+      # output is encrypted). Only appended when both secrets are set.
+      - name: Weekhap login
+        env:
+          WEEKHAP_USER: ${{ secrets.WEEKHAP_TEST_USER }}
+          WEEKHAP_PASSWORD: ${{ secrets.WEEKHAP_TEST_PASSWORD }}
+          BRIEF_FILE: ${{ inputs.brief }}
+        run: |
+          if [ -n "$WEEKHAP_USER" ] && [ -n "$WEEKHAP_PASSWORD" ] && [ -f "$BRIEF_FILE" ]; then
+            printf '\n## Inloggen\nGebruikersnaam: `%s`\nWachtwoord: `%s`\n' "$WEEKHAP_USER" "$WEEKHAP_PASSWORD" >> "$BRIEF_FILE"
+          fi
+
       # Hosts of block_hosts are blocked inside the browser (scripts/web/browser.py):
       # the tester is told where a link to one of them would have gone.
       - name: Browser + agent
