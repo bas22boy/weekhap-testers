@@ -534,6 +534,7 @@ jobs:
         run: |
           if [ -n "$WEEKHAP_USER" ] && [ -n "$WEEKHAP_PASSWORD" ] && [ -f "$BRIEF_FILE" ]; then
             printf '\n## Inloggen\nGebruikersnaam: `%s`\nWachtwoord: `%s`\n' "$WEEKHAP_USER" "$WEEKHAP_PASSWORD" >> "$BRIEF_FILE"
+            printf 'Typ ze met enkele aanhalingstekens, anders verandert de shell tekens als $ of !: `python3 scripts/web/type.py '"'"'...'"'"'`. Zonder de backticks.\n' >> "$BRIEF_FILE"
           fi
 
       # Hosts of block_hosts are blocked inside the browser (scripts/web/browser.py):
