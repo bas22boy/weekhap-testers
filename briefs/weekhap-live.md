@@ -9,9 +9,8 @@ Lees eerst AGENT_BRIEF.md: de regels en het rapport gelden hier ook. Dit voegt e
 - **Inloggen:** met de gebruikersnaam en het wachtwoord onderaan deze opdracht. Maak geen nieuw
   account, gebruik "Nieuw hier?" en "Log in met Google" niet, en verander het wachtwoord niet.
   Zet de gebruikersnaam en het wachtwoord nergens in je rapport.
-- **Je deelt dit account met andere testers die tegelijk testen.** Staat er al iets in het weekmenu
-  of de lijst dat jij er niet in zette, of verandert de gekozen winkel, dan is dat een andere tester,
-  geen fout. Kies aan het begin de winkel uit je doel (staat er geen in, laat hem dan staan).
+- **Dit account is alleen van jou.** Wat er al in staat, komt van een eerdere testronde; ruim het
+  gerust op. Kies aan het begin de winkel uit je doel (staat er geen in, laat hem dan staan).
 - **Niet doen:** een echt mandje bij een winkel vullen of iets bestellen, een winkelaccount koppelen,
   het account of gegevens verwijderen, uitnodigingen of mails naar echte adressen sturen.
 - **Je doel** staat bij je persona. Speel het eerlijk; lukt iets niet, dan is dat een bevinding.

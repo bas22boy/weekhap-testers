@@ -531,7 +531,11 @@ jobs:
           WEEKHAP_USER: ${{ secrets.WEEKHAP_TEST_USER }}
           WEEKHAP_PASSWORD: ${{ secrets.WEEKHAP_TEST_PASSWORD }}
           BRIEF_FILE: ${{ inputs.brief }}
+          PERSONA: ${{ matrix.persona }}
         run: |
+          # each tester its own account (ai-tester-sanne, ...): a shared one made testers see
+          # each other's changes as bugs (14 December 2026)
+          [ -n "$WEEKHAP_USER" ] && WEEKHAP_USER="$WEEKHAP_USER-$PERSONA"
           if [ -n "$WEEKHAP_USER" ] && [ -n "$WEEKHAP_PASSWORD" ] && [ -f "$BRIEF_FILE" ]; then
             printf '\n## Inloggen\nGebruikersnaam: `%s`\nWachtwoord: `%s`\n' "$WEEKHAP_USER" "$WEEKHAP_PASSWORD" >> "$BRIEF_FILE"
             printf 'Typ ze met enkele aanhalingstekens, anders verandert de shell tekens als $ of !: `python3 scripts/web/type.py '"'"'...'"'"'`. Zonder de backticks.\n' >> "$BRIEF_FILE"
