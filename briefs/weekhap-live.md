@@ -28,5 +28,6 @@ Lees eerst AGENT_BRIEF.md: de regels en het rapport gelden hier ook. Dit voegt e
   - kennismaken: "wie eet mee", keukengerei, "wat lust je", de voorbeeldweek en "per jaar";
   - Ontdekken: de kooktijdfilter, "Ongezond", afwisseling, en wisselen van winkel (ook Picnic en
     Nettorama, die nog geen producten hebben);
-  - weekmenu in één tik, swipen, samen afvinken op de lijst, "Aanbiedingen bij" je winkel;
+  - weekmenu in één tik, swipen, restjes eerst, samen afvinken op de lijst, "Aanbiedingen bij" je winkel;
+  - de overdracht naar het mandje bij een andere winkel dan AH: kijk tot vlak voor het mandje, vul het niet;
   - ingrediënten noemen geen supermarkt meer ("knoflook", niet "jumbo knoflook").
