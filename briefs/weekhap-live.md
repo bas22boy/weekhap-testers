@@ -24,14 +24,14 @@ Lees eerst AGENT_BRIEF.md: de regels en het rapport gelden hier ook. Dit voegt e
   - teksten in het Engels, afgekapte of overlappende tekst, knoppen onder de rand of het toetsenbord;
   - na een herlaadactie (`reload`): is je weekmenu en lijst er nog?
 - **Rapport in het Nederlands.**
-- **Nieuw sinds de vorige ronde (16 december).** Kom je er onderweg langs, kijk dan extra goed:
-  - snelheid: zoeken, Ontdekken en de lijst openen (noteer hoe lang je wacht, ook als het vlot gaat);
-  - de rondleiding door de app (voor een nieuw account, en opnieuw te starten in Instellingen);
-  - prijzen op de lijst: een doorgestreepte prijs moet echte korting zijn; een los product per kilo
-    (gember, gewogen groente) kost wat je nodig hebt; bij een actie als "5 voor € 10" koopt de lijst er 5
-    als dat goedkoper is, met uitleg;
-  - gourmet- en fondue-recepten: het gourmetstel zelf hoort niet op de lijst;
-  - de indeling van de lijst: kip of vlees niet onder "Kerst";
-  - je gegevens downloaden en de privacyverklaring (Instellingen);
-  - allergieën: "varkensvlees" (halal) en noten bij saté;
-  - ingrediënten noemen geen supermarkt meer ("knoflook", niet "jumbo knoflook").
+- **Nieuw sinds de vorige ronde (17 december, ochtend).** Kom je er onderweg langs, kijk dan extra goed:
+  - bij Jumbo of een andere winkel dan AH: overal "aanbieding" en "huismerk", nergens "bonus" of "AH";
+  - aanbiedingen op de lijst: één regel per product, eerlijke besparing, met de winkelnaam erbij;
+  - zoeken zonder merknaam, en hoeveelheden die je in de winkel echt kunt kopen (mosselen in de
+    schelp: een paar bakjes, niet zeven);
+  - eieren (ook "scharreleieren" en "eierdooier") op één regel "ei"; kaas als "48+ kaas" is gewoon kaas;
+  - snelheid van zoeken en Ontdekken (noteer hoe lang je wacht, ook als het vlot gaat);
+  - producten zonder prijs online: "Prijs in de winkel";
+  - Voorraad: wat je in huis hebt, en of je dat makkelijk bijhoudt;
+  - een recept binnenhalen van een foto (Recept binnenhalen, optie Foto);
+  - de voorwaarden en de privacyverklaring (Instellingen, en https://homemeal.io/voorwaarden).
