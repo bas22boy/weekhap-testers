@@ -24,10 +24,14 @@ Lees eerst AGENT_BRIEF.md: de regels en het rapport gelden hier ook. Dit voegt e
   - teksten in het Engels, afgekapte of overlappende tekst, knoppen onder de rand of het toetsenbord;
   - na een herlaadactie (`reload`): is je weekmenu en lijst er nog?
 - **Rapport in het Nederlands.**
-- **Nieuw sinds de vorige ronde (15 december).** Kom je er onderweg langs, kijk dan extra goed:
-  - kennismaken: "wie eet mee", keukengerei, "wat lust je", de voorbeeldweek en "per jaar";
-  - Ontdekken: de kooktijdfilter, "Ongezond", afwisseling, en wisselen van winkel (ook Picnic en
-    Nettorama, die nog geen producten hebben);
-  - weekmenu in één tik, swipen, restjes eerst, samen afvinken op de lijst, "Aanbiedingen bij" je winkel;
-  - de overdracht naar het mandje bij een andere winkel dan AH: kijk tot vlak voor het mandje, vul het niet;
+- **Nieuw sinds de vorige ronde (16 december).** Kom je er onderweg langs, kijk dan extra goed:
+  - snelheid: zoeken, Ontdekken en de lijst openen (noteer hoe lang je wacht, ook als het vlot gaat);
+  - de rondleiding door de app (voor een nieuw account, en opnieuw te starten in Instellingen);
+  - prijzen op de lijst: een doorgestreepte prijs moet echte korting zijn; een los product per kilo
+    (gember, gewogen groente) kost wat je nodig hebt; bij een actie als "5 voor € 10" koopt de lijst er 5
+    als dat goedkoper is, met uitleg;
+  - gourmet- en fondue-recepten: het gourmetstel zelf hoort niet op de lijst;
+  - de indeling van de lijst: kip of vlees niet onder "Kerst";
+  - je gegevens downloaden en de privacyverklaring (Instellingen);
+  - allergieën: "varkensvlees" (halal) en noten bij saté;
   - ingrediënten noemen geen supermarkt meer ("knoflook", niet "jumbo knoflook").
