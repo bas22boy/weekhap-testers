@@ -24,14 +24,12 @@ Lees eerst AGENT_BRIEF.md: de regels en het rapport gelden hier ook. Dit voegt e
   - teksten in het Engels, afgekapte of overlappende tekst, knoppen onder de rand of het toetsenbord;
   - na een herlaadactie (`reload`): is je weekmenu en lijst er nog?
 - **Rapport in het Nederlands.**
-- **Nieuw sinds de vorige ronde (17 december, ochtend).** Kom je er onderweg langs, kijk dan extra goed:
-  - bij Jumbo of een andere winkel dan AH: overal "aanbieding" en "huismerk", nergens "bonus" of "AH";
-  - aanbiedingen op de lijst: één regel per product, eerlijke besparing, met de winkelnaam erbij;
-  - zoeken zonder merknaam, en hoeveelheden die je in de winkel echt kunt kopen (mosselen in de
-    schelp: een paar bakjes, niet zeven);
-  - eieren (ook "scharreleieren" en "eierdooier") op één regel "ei"; kaas als "48+ kaas" is gewoon kaas;
-  - snelheid van zoeken en Ontdekken (noteer hoe lang je wacht, ook als het vlot gaat);
-  - producten zonder prijs online: "Prijs in de winkel";
-  - Voorraad: wat je in huis hebt, en of je dat makkelijk bijhoudt;
-  - een recept binnenhalen van een foto (Recept binnenhalen, optie Foto);
-  - de voorwaarden en de privacyverklaring (Instellingen, en https://homemeal.io/voorwaarden).
+- **Nieuw sinds de vorige ronde (18 december, nacht).** Kom je er onderweg langs, kijk dan extra goed:
+  - bij een andere winkel dan AH: nergens "bonus" of "AH" (ook niet in "Wat kost deze week?", bij
+    de prijs per kilo en bij het zoeken in de aanbiedingen);
+  - ALDI als winkel: de lijst en de app zeggen allebei ALDI;
+  - de privacyverklaring en de voorwaarden openen bovenaan;
+  - een recept binnenhalen: "Link of foto" bij Eigen recept toevoegen;
+  - zoeken met een gewone zin ("iets makkelijks met kip");
+  - pappardelle en Italiaanse kruiden op de lijst: het juiste product;
+  - prijzen, aanbiedingen en of de producten bij het ingrediënt passen.
