@@ -32,6 +32,6 @@ Lees eerst AGENT_BRIEF.md: de regels en het rapport gelden hier ook. Dit voegt e
   - allergie "noten" in je voorkeuren: komen er nog recepten met pinda's of satésaus voorbij?
   - ingrediëntnamen zonder merk of winkel: geen "koelverse", "de zaanse hoeve", "nieuwe standaard",
     "tasty tom", "jumbo" of "ah" in een ingrediënt;
-  - op je lijst: past elk product bij het ingrediënt (vlees bij vlees, licht bij licht)? Een lijst
-    van een eerdere ronde mag je gewoon openen: oude fouten horen nu hersteld te zijn;
+  - op je lijst: past elk product bij het ingrediënt (vlees bij vlees, licht bij licht)? Maak voor
+    deze hertest een nieuwe boodschappenlijst (zet een ander recept in je week), niet alleen de oude;
   - eigen recept: een ingrediënt zonder naam (alleen "500 g") hoort niet op het recept te komen.
