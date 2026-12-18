@@ -24,19 +24,16 @@ Lees eerst AGENT_BRIEF.md: de regels en het rapport gelden hier ook. Dit voegt e
   - teksten in het Engels, afgekapte of overlappende tekst, knoppen onder de rand of het toetsenbord;
   - na een herlaadactie (`reload`): is je weekmenu en lijst er nog?
 - **Rapport in het Nederlands.**
-- **Nieuw sinds de vorige ronde (18 december, nacht).** Kom je er onderweg langs, kijk dan extra goed:
-  - bij een andere winkel dan AH: nergens "bonus" of "AH" (ook niet in "Wat kost deze week?", bij
-    de prijs per kilo en bij het zoeken in de aanbiedingen);
-  - ALDI als winkel: de lijst en de app zeggen allebei ALDI;
-  - de privacyverklaring en de voorwaarden openen bovenaan;
-  - een recept binnenhalen: "Link of foto" bij Eigen recept toevoegen;
-  - zoeken met een gewone zin ("iets makkelijks met kip");
-  - pappardelle en Italiaanse kruiden op de lijst: het juiste product;
-  - prijzen, aanbiedingen en of de producten bij het ingrediënt passen;
-  - (18 december, later) zoeken met een gewone zin met vlees of vis ("iets makkelijks met kip")
-    met en zonder Vega-filter; runderlappen of riblappen op de lijst: rund, geen varken;
-  - "Download je gegevens" in Instellingen > Account; een te groot budget (meer dan € 10.000);
-  - delen dat niet lukt: een melding met "Kopieer"; "Samen één lijst?" op Mandje;
-  - bij een andere winkel: de teksten over aanbiedingen en bezorgkosten in Instellingen;
-  - "Wat kost deze week?": het aantal porties, ook met dubbel koken;
-  - restjes-ideeën later in de week: geen dagen die al voorbij zijn.
+- **Nieuw sinds de vorige ronde (18 december, ochtend).** Kom je er onderweg langs, kijk dan extra goed:
+  - zoeken met een tijd ("iets met kip onder 30 minuten", "binnen een half uur") en met restjes
+    ("ik heb nog paprika en rijst over");
+  - de Vega-keuze op Ontdekken: blijft staan tijdens het zoeken, en zegt waarom hij aan staat;
+  - je eigen recepten bij het zoeken ("In Mijn recepten") en op Ontdekken;
+  - een recept met een ander aantal personen: het aantal en de prijs komen uit je week;
+  - Voorraad: de schuif zegt "Bijna op" en "Op"; daarna zegt Mandje dat je voorraad veranderd is;
+  - de koelkast: wat er na het koken overblijft van je boodschappen;
+  - "In de bonus" en de bonusweek: het product dat je zocht staat bovenaan;
+  - een andere winkel kiezen terwijl je al een lijst hebt: de lijst wordt meteen voor die winkel;
+  - tekst plakken bij Eigen recept, ook alles op één regel en met "voor 6";
+  - een recept verwijderen dat op je week staat;
+  - bij een andere winkel: de meldingen in Instellingen.
