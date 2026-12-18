@@ -23,6 +23,10 @@ Lees eerst AGENT_BRIEF.md: de regels en het rapport gelden hier ook. Dit voegt e
   - producten op de lijst die niet passen bij het ingrediënt (verkeerd product gekoppeld);
   - teksten in het Engels, afgekapte of overlappende tekst, knoppen onder de rand of het toetsenbord;
   - na een herlaadactie (`reload`): is je weekmenu en lijst er nog?
+- **Niet melden, dit komt door de testbrowser:** op een iPhone of iPad staat in sommige screenshots
+  linksboven een wit vlak van ±110 × 110 px (of een klein wit hoekje). Dat zijn doorzichtige pixels
+  van de testbrowser (WebKit); de app tekent daar niets wits, en op Android komt het nooit voor.
+  Neem nog een screenshot als het tekst bedekt die je wilt lezen.
 - **Rapport in het Nederlands.**
 - **Nieuw sinds de vorige ronde (18 december, middag).** Kom je er onderweg langs, kijk dan extra goed:
   - Mandje met een lijst die nog voor een andere winkel is: de app maakt hem zelf opnieuw voor
