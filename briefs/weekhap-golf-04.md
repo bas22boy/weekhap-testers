@@ -28,6 +28,9 @@ Lees eerst AGENT_BRIEF.md: de regels en het rapport gelden hier ook. Dit voegt e
   linksboven een wit vlak van ±110 × 110 px (of een klein wit hoekje). Dat zijn doorzichtige pixels
   van de testbrowser (WebKit); de app tekent daar niets wits, en op Android komt het nooit voor.
   Neem nog een screenshot als het tekst bedekt die je wilt lezen.
+- **Ook niet melden:** `sw.js load failed` of een andere fout over de service worker in de console op
+  een iPhone of iPad. De testbrowser (WebKit zonder scherm) kent geen service workers; op een echte
+  iPhone en op Android laadt hij wel.
 - **Rapport in het Nederlands.**
 - **Nieuw sinds de vorige ronde (18 december, middag).** Kom je er onderweg langs, kijk dan extra goed:
   - Mandje met een lijst die nog voor een andere winkel is: de app maakt hem zelf opnieuw voor
