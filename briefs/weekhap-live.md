@@ -32,4 +32,11 @@ Lees eerst AGENT_BRIEF.md: de regels en het rapport gelden hier ook. Dit voegt e
   - een recept binnenhalen: "Link of foto" bij Eigen recept toevoegen;
   - zoeken met een gewone zin ("iets makkelijks met kip");
   - pappardelle en Italiaanse kruiden op de lijst: het juiste product;
-  - prijzen, aanbiedingen en of de producten bij het ingrediënt passen.
+  - prijzen, aanbiedingen en of de producten bij het ingrediënt passen;
+  - (18 december, later) zoeken met een gewone zin met vlees of vis ("iets makkelijks met kip")
+    met en zonder Vega-filter; runderlappen of riblappen op de lijst: rund, geen varken;
+  - "Download je gegevens" in Instellingen > Account; een te groot budget (meer dan € 10.000);
+  - delen dat niet lukt: een melding met "Kopieer"; "Samen één lijst?" op Mandje;
+  - bij een andere winkel: de teksten over aanbiedingen en bezorgkosten in Instellingen;
+  - "Wat kost deze week?": het aantal porties, ook met dubbel koken;
+  - restjes-ideeën later in de week: geen dagen die al voorbij zijn.
