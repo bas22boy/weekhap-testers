@@ -27,8 +27,10 @@ FOCUS = [
     "Een andere winkel: kies een andere winkel dan AH (Jumbo, Dirk, PLUS, Lidl, ALDI of een "
     "andere). Klopt alles bij die winkel: producten, prijzen, aanbiedingen, de woorden? Zet de "
     "winkel aan het eind terug op die uit je doel.",
-    "Samen: kijk naar het huishouden, uitnodigen, de lijst delen en samen afvinken. Stuur niets "
-    "naar echte adressen.",
+    "Samen: kijk naar het huishouden, uitnodigen en samen één lijst: wat de een aanpast of op "
+    "'Heb ik al' zet, ziet de ander. Afvinken in de winkel kan als je zelf naar de winkel gaat "
+    "(Instellingen, Winkel, 'Zelf naar de winkel'): dan vink je in Mandje af wat je in je "
+    "karretje legt. Stuur niets naar echte adressen.",
     "Instellingen: loop alles door: wensen, eten en allergieën, dieet, budget, je winkel, "
     "privacy, je gegevens downloaden, de voorwaarden. Doet elke keuze wat hij zegt?",
     "Terugkomen: gebruik de app alsof je een paar dagen later terugkomt. Herlaad, ga terug, "

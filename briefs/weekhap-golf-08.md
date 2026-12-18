@@ -16,7 +16,7 @@ Lees eerst AGENT_BRIEF.md: de regels en het rapport gelden hier ook. Dit voegt e
   gerust op. Kies aan het begin de winkel uit je doel (staat er geen in, laat hem dan staan).
 - **Niet doen:** een echt mandje bij een winkel vullen of iets bestellen, een winkelaccount koppelen,
   het account of gegevens verwijderen, uitnodigingen of mails naar echte adressen sturen.
-- **Focus van deze golf (8 van 10):** Samen: kijk naar het huishouden, uitnodigen, de lijst delen en samen afvinken. Stuur niets naar echte adressen.
+- **Focus van deze golf (8 van 10):** Samen: kijk naar het huishouden, uitnodigen en samen één lijst: wat de een aanpast of op 'Heb ik al' zet, ziet de ander. Afvinken in de winkel kan als je zelf naar de winkel gaat (Instellingen, Winkel, 'Zelf naar de winkel'): dan vink je in Mandje af wat je in je karretje legt. Stuur niets naar echte adressen.
 - **Je doel** staat bij je persona. Speel het eerlijk; lukt iets niet, dan is dat een bevinding.
 - **Let vooral op:**
   - kloppen prijzen, aanbiedingen en kortingspercentages met de gekozen winkel (een korting die
