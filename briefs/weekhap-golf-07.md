@@ -32,14 +32,17 @@ Lees eerst AGENT_BRIEF.md: de regels en het rapport gelden hier ook. Dit voegt e
   een iPhone of iPad. De testbrowser (WebKit zonder scherm) kent geen service workers; op een echte
   iPhone en op Android laadt hij wel.
 - **Rapport in het Nederlands.**
-- **Nieuw sinds de vorige ronde (18 december, middag).** Kom je er onderweg langs, kijk dan extra goed:
-  - Mandje met een lijst die nog voor een andere winkel is: de app maakt hem zelf opnieuw voor
-    jouw winkel;
-  - Ontdekken met Vega aan: vind je niets, zegt de melding dat Vega aan staat;
-  - de ideeën voor je restjes op Mandje, ook na herladen;
-  - de budgetmeter: een kort balkje naast "budget" onderin Mandje;
-  - Week: hoeveel kookavonden er gepland zijn, ook later in de week;
-  - Voorraad: iets toevoegen met een heel lange naam;
-  - eerder nieuw, nog steeds goed om te bekijken: zoeken met een tijd of met restjes, je eigen
-    recepten bij het zoeken, de schuif "Bijna op" en "Op", een andere winkel kiezen terwijl je
-    al een lijst hebt, en tekst plakken bij Eigen recept.
+- **Nieuw sinds de vorige ronde (18 december, avond).** Kom je er onderweg langs, kijk dan extra goed:
+  - een Engels recept bij Eigen recept (tekst plakken of een link): krijgt elke regel het goede
+    product, ook "lb", "oz", "light" en keuzes als "Greek or natural yoghurt"?
+  - een melding bovenaan Week en de lijst als een gerecht of product iets bevat wat je wilt
+    vermijden, zoals noten;
+  - "varkensvlees (halal)" bij de eerste keuzes onder Eten;
+  - de knop "Afvinklijst" voor wie in de winkel boodschappen doet;
+  - Week: "Rest van de week" bij de kookavonden, later in de week;
+  - een aanbieding als "1 + 1 gratis": hoeveel goedkoper is het voor wat je nodig hebt?
+  - Voorraad: iets typen dat de app onder een andere naam bewaart. Zegt hij waar het staat?
+  - "Ander product voor ..." en zoeken bij de winkel: staat er ooit dierenvoeding tussen?
+  - eerder nieuw, nog steeds goed om te bekijken: Mandje met een lijst voor een andere winkel,
+    Ontdekken met Vega aan, de restjes-ideeën, de budgetmeter, zoeken met een hele zin, en
+    "Goedkoopst eerst".
