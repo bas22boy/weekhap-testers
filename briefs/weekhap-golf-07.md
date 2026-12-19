@@ -32,17 +32,14 @@ Lees eerst AGENT_BRIEF.md: de regels en het rapport gelden hier ook. Dit voegt e
   een iPhone of iPad. De testbrowser (WebKit zonder scherm) kent geen service workers; op een echte
   iPhone en op Android laadt hij wel.
 - **Rapport in het Nederlands.**
-- **Nieuw sinds de vorige ronde (18 december, avond).** Kom je er onderweg langs, kijk dan extra goed:
-  - een Engels recept bij Eigen recept (tekst plakken of een link): krijgt elke regel het goede
-    product, ook "lb", "oz", "light" en keuzes als "Greek or natural yoghurt"?
-  - een melding bovenaan Week en de lijst als een gerecht of product iets bevat wat je wilt
-    vermijden, zoals noten;
-  - "varkensvlees (halal)" bij de eerste keuzes onder Eten;
-  - de knop "Afvinklijst" voor wie in de winkel boodschappen doet;
-  - Week: "Rest van de week" bij de kookavonden, later in de week;
-  - een aanbieding als "1 + 1 gratis": hoeveel goedkoper is het voor wat je nodig hebt?
-  - Voorraad: iets typen dat de app onder een andere naam bewaart. Zegt hij waar het staat?
-  - "Ander product voor ..." en zoeken bij de winkel: staat er ooit dierenvoeding tussen?
-  - eerder nieuw, nog steeds goed om te bekijken: Mandje met een lijst voor een andere winkel,
-    Ontdekken met Vega aan, de restjes-ideeën, de budgetmeter, zoeken met een hele zin, en
-    "Goedkoopst eerst".
+- **Nieuw sinds de vorige ronde (19 december).** Kom je er onderweg langs, kijk dan extra goed:
+  - zoeken: komt er binnen een paar seconden iets, ook met een typfout ("spageti")?
+  - Vega aan bij Ontdekken: staan er alleen vegetarische recepten, ook zonder "vega" in de titel?
+  - de knop op de lijst heet nu "Bonus scheelt tot € …": klopt dat met wat je in het blad
+    erachter en bij de producten ziet?
+  - "Lijst bijwerken" na een wijziging in Week: verandert de lijst meteen, zonder herladen?
+  - Voorraad: een potje op "bijna op" zetten of weghalen. Blijft het staan, en kun je weghalen
+    ongedaan maken?
+  - de prijs per persoon van een gepland recept: dezelfde in de lijst en op de receptpagina?
+  - eerder nieuw, nog steeds goed om te bekijken: Engelse recepten bij Eigen recept, de melding
+    over wat je wilt vermijden, de Afvinklijst, "Rest van de week" en "1 + 1 gratis".

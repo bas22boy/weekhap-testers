@@ -5,13 +5,14 @@
 set -u
 cd /c/Users/Basva/Documents/weekhap-testers || exit 1
 LOG=${GOLVEN_LOG:-runs/golven.log}
-PERSONAS=sanne,henk,fatima,daan,ruud,noor,kees,lotte,ahmed,ingrid,bram,eva,joost,mila,gerrit,yara,tim,anouk,wim,sophie
+# GOLVEN_PERSONAS: fewer testers per wave; GOLVEN_MODEL: e.g. haiku (supermarkt#603 6: small waves on haiku)
+PERSONAS=${GOLVEN_PERSONAS:-sanne,henk,fatima,daan,ruud,noor,kees,lotte,ahmed,ingrid,bram,eva,joost,mila,gerrit,yara,tim,anouk,wim,sophie}
 for n in $(seq "${1:-1}" "${2:-10}"); do
   nn=$(printf %02d "$n")
   before=$(gh run list -R bas22boy/weekhap-testers --workflow agent-testers.yml -L 1 --json databaseId --jq '.[0].databaseId')
   gh workflow run agent-testers.yml --repo bas22boy/weekhap-testers -f web_url=https://homemeal.io/ \
     -f web_personas=$PERSONAS -f android_personas=none -f ios_personas=none \
-    -f brief=briefs/weekhap-golf-$nn.md > /dev/null 2>&1
+    -f brief=briefs/weekhap-golf-$nn.md ${GOLVEN_MODEL:+-f model=$GOLVEN_MODEL} > /dev/null 2>&1
   run=$before
   for _ in $(seq 1 30); do
     sleep 10
