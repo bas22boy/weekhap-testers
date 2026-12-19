@@ -58,3 +58,9 @@
 - Golf 9: Eten-venster "doorzichtig" met de pagina erachter: glas zonder blur in de testbrowser; Klaar staat in de footer.
 - Golf 9: privacyverklaring noemt Bas, voorwaarden Bas en Thomas (4 testers); privacy noemt alleen AH (Mila). Juridisch: voor Bas (#550).
 - Golf 9: "Bonusprijzen t/m 27 december": einddatum van AH zelf (kerst), niet nagerekend.
+
+## Ronde 9 (19 dec, golf 8-10; open punten in supermarkt#619)
+- Waarschuwing "je eet vegetarisch" of noten bij een account dat dat niet heeft: voorkeur van een eerdere tester op hetzelfde account.
+- Recept "halal" in het weekmenu en 5 gerechten bij 4 kookavonden: gerechten van eerdere testers.
+- Traagheid in golf 10 (inloggen 30-40 s, zoeken 10-20 s, "even druk"): acht testers tegelijk; fix in de PR bij #619.
+- Knop heet "Aanbiedingen schelen tot" bij Jumbo/andere winkels en "Bonus scheelt tot" bij AH: bewust.
