@@ -32,14 +32,15 @@ Lees eerst AGENT_BRIEF.md: de regels en het rapport gelden hier ook. Dit voegt e
   een iPhone of iPad. De testbrowser (WebKit zonder scherm) kent geen service workers; op een echte
   iPhone en op Android laadt hij wel.
 - **Rapport in het Nederlands.**
-- **Nieuw sinds de vorige ronde (19 december).** Kom je er onderweg langs, kijk dan extra goed:
-  - zoeken: komt er binnen een paar seconden iets, ook met een typfout ("spageti")?
-  - Vega aan bij Ontdekken: staan er alleen vegetarische recepten, ook zonder "vega" in de titel?
-  - de knop op de lijst heet nu "Bonus scheelt tot € …": klopt dat met wat je in het blad
-    erachter en bij de producten ziet?
-  - "Lijst bijwerken" na een wijziging in Week: verandert de lijst meteen, zonder herladen?
-  - Voorraad: een potje op "bijna op" zetten of weghalen. Blijft het staan, en kun je weghalen
-    ongedaan maken?
-  - de prijs per persoon van een gepland recept: dezelfde in de lijst en op de receptpagina?
-  - eerder nieuw, nog steeds goed om te bekijken: Engelse recepten bij Eigen recept, de melding
-    over wat je wilt vermijden, de Afvinklijst, "Rest van de week" en "1 + 1 gratis".
+- **Nieuw sinds de vorige ronde (23 december).** Kom je er onderweg langs, kijk dan extra goed:
+  - elke winkel heeft nu eigen producten, prijzen en aanbiedingen (Colruyt, Delhaize en Picnic hebben geen
+    aanbiedingen, Nettorama alleen namen zonder prijs). Zie je bij een andere winkel dan AH ergens een woord,
+    prijs of product van AH?
+  - Ontdekken: alles staat in rijen die je opzij veegt, met de korting en een korte reden op de tegel.
+    Springt er iets terwijl je kijkt? Klopt de korting met de receptpagina en met de lijst?
+  - van winkel wisselen: verandert alles mee (Ontdekken, Week, lijst, aanbiedingen), en hoe lang duurt het?
+  - een recept toevoegen door de tekst van een bericht te plakken: kloppen ingrediënten en stappen?
+  - geschatte calorieen hebben een plusminusteken; Voorraad toont grammen bij een potje;
+  - Instellingen: Meldingen met een geluidje kiezen; de kookwekker bij een recept.
+- **Wees precies.** Noem bij elke bevinding de exacte tekst, het recept, het product, de winkel en het bedrag
+  die je zag. Doe een stap twee keer voor je hem als fout meldt, en meld alleen wat op je screenshot staat.

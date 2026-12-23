@@ -65,7 +65,12 @@
 - Traagheid in golf 10 (inloggen 30-40 s, zoeken 10-20 s, "even druk"): acht testers tegelijk; fix in de PR bij #619.
 - Knop heet "Aanbiedingen schelen tot" bij Jumbo/andere winkels en "Bonus scheelt tot" bij AH: bewust.
 
-## Ronde 10 (23 dec; open punten in supermarkt#702)
+## Ronde 10 (23 dec, alle golven; open punten in supermarkt#702)
+- Opgelost en live (supermarkt#705, #728): "Opnieuw" op de afvinklijst klein, "Rest van de week" telt voorbije dag, "1 stuks", dubbele datum in de weekkiezer, schouderham/spek niet herkend bij halal, "[GESPONSORD]", 2 pakken zonder totaalprijs, "Automatisch" afgekapt.
+- Prijs op tegel anders dan op receptpagina: tegel rekent met je gewone aantal personen, het recept met het aantal op je week. Top 5 en zoeken volgen de week; de rijen nog niet.
+- Panelen zo doorzichtig dat de pagina erdoorheen loopt: glas zonder blur in de testbrowser.
+- Golf 8-9, opgelost en live met supermarkt#728: half afgesneden labels op de swipekaart, kookstand na herladen kwijt, "Wissel van product" met actie van deze week bij een lijst van volgende week, "Per maand" zegt bij Jumbo/PLUS dat er geen online mandje is, knop "Naar woensdag" uit zijn vak, "Goedkoopst eerst" na "Meer recepten".
+- "Weekmenu in één tik" vult alleen ma t/m vr en kan over het budget gaan: staat open in supermarkt#702.
 - "Weekmenu in één tik" herhaalt een gerecht pas na ruim 3 weken en geeft daardoor in januari en eind februari hetzelfde menu: bewust.
 - Week opent na herladen op de week die je koos, tot je de app sluit: bewust (supermarkt#447).
 - Geen prijs naast "Lijst bijwerken": bewust, de lijst is dan verouderd.
