@@ -26,7 +26,7 @@
 - "5 g" op twee regels, 0 g / negatief bij eigen recept, bonuslabel bij recepten.
 
 ## Ronde 6 (18 dec): bewust gelaten of niet na te bootsen
-- "Weekmenu in één tik" gaat in één keer door naar het mandje: zo ontworpen (WeekPage).
+- "Weekmenu in één tik" toont sinds 23 december eerst het weekmenu; de lijst maak je daarna zelf (supermarkt#743). Springt hij toch meteen naar het mandje, meld dat dan.
 - Kookavonden "3 van 5": klopt als er gerechten op de restjesdag of een niet-kookdag staan.
 - Hartjesknop heet "<recept> bewaren als favoriet": het hulpmiddel kortte af.
 - Terug uit privacy zet Instellingen bovenaan: niet na te bootsen zonder e2e lokaal; secties onthouden open in localStorage.
@@ -64,3 +64,13 @@
 - Recept "halal" in het weekmenu en 5 gerechten bij 4 kookavonden: gerechten van eerdere testers.
 - Traagheid in golf 10 (inloggen 30-40 s, zoeken 10-20 s, "even druk"): acht testers tegelijk; fix in de PR bij #619.
 - Knop heet "Aanbiedingen schelen tot" bij Jumbo/andere winkels en "Bonus scheelt tot" bij AH: bewust.
+
+## Ronde 10 (23 dec; open punten in supermarkt#702)
+- "Weekmenu in één tik" herhaalt een gerecht pas na ruim 3 weken en geeft daardoor in januari en eind februari hetzelfde menu: bewust.
+- Week opent na herladen op de week die je koos, tot je de app sluit: bewust (supermarkt#447).
+- Geen prijs naast "Lijst bijwerken": bewust, de lijst is dan verouderd.
+- "Recept delen" toont namen van andere testaccounts: accounts die Bas zelf aanmaakte zien elkaar bewust (supermarkt#228).
+- "? g" onder een potje en afgebroken namen in potjes en koelkast: bekend, de look ligt vast (akkoord Thomas nodig).
+- Nieuwe lijst met gerechten van voorbije dagen vraagt eerst "al in huis?": zo gebouwd (supermarkt#743).
+- Prijs is €2,99 per maand of €28,70 per jaar, aanbieder is ChargeField: klopt (supermarkt#743).
+- Koppelfouten (verkeerd product, te grote verpakking) zijn voor supermarkt#703. Meld alleen nieuwe, met recept, winkel en product.
