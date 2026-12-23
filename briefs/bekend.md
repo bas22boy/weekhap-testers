@@ -71,3 +71,6 @@
 - Voorbije dagen op de boodschappenlijst, en "Weekmenu in één tik" dat meteen naar de lijst gaat: keuze voor Bas.
 - Verkeerd gekoppelde producten: verzameld voor supermarkt#703; meld alleen nieuwe.
 - Panelen zo doorzichtig dat de pagina erdoorheen loopt: glas zonder blur in de testbrowser.
+- Golf 8-9, opgelost in supermarkt#728 (nog niet live): half afgesneden labels op de swipekaart, kookstand na herladen kwijt, "Wissel van product" met actie van deze week bij een lijst van volgende week, "Per maand" zegt bij Jumbo/PLUS dat er geen online mandje is, knop "Naar woensdag" uit zijn vak, "Goedkoopst eerst" na "Meer recepten".
+- Week opent na herladen op de week die je koos, tot je de app sluit: bewust.
+- "Weekmenu in één tik" vult alleen ma t/m vr en kan over het budget gaan: staat open in supermarkt#702.
