@@ -64,3 +64,10 @@
 - Recept "halal" in het weekmenu en 5 gerechten bij 4 kookavonden: gerechten van eerdere testers.
 - Traagheid in golf 10 (inloggen 30-40 s, zoeken 10-20 s, "even druk"): acht testers tegelijk; fix in de PR bij #619.
 - Knop heet "Aanbiedingen schelen tot" bij Jumbo/andere winkels en "Bonus scheelt tot" bij AH: bewust.
+
+## Ronde 10 (23 dec, golf 1-7; open punten in supermarkt#702)
+- Opgelost, komt live met supermarkt#705 of de bundel erna: "Opnieuw" op de afvinklijst klein, "Rest van de week" telt voorbije dag, "1 stuks", dubbele datum in de weekkiezer, schouderham/spek niet herkend bij halal, "[GESPONSORD]", 2 pakken zonder totaalprijs, "Automatisch" afgekapt.
+- Prijs op tegel anders dan op receptpagina: tegel rekent met je gewone aantal personen, het recept met het aantal op je week. Top 5 en zoeken volgen de week; de rijen nog niet.
+- Voorbije dagen op de boodschappenlijst, en "Weekmenu in één tik" dat meteen naar de lijst gaat: keuze voor Bas.
+- Verkeerd gekoppelde producten: verzameld voor supermarkt#703; meld alleen nieuwe.
+- Panelen zo doorzichtig dat de pagina erdoorheen loopt: glas zonder blur in de testbrowser.
